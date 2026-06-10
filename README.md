@@ -1,36 +1,154 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎓 CollegeFinder
 
-## Getting Started
+A modern college discovery platform built with Next.js, Prisma, PostgreSQL, and TypeScript.
 
-First, run the development server:
+CollegeFinder helps students search, compare, and explore colleges based on ratings, fees, placements, and location.
+
+---
+
+## 🚀 Features
+
+### 🔍 College Search
+
+* Search colleges by name
+* Search by city or state
+* Instant filtering
+
+### 📊 College Comparison
+
+* Compare multiple colleges
+* View ratings, fees, and placement statistics
+
+### ⭐ College Details
+
+* Detailed college information
+* Courses offered
+* Placement records
+* Student reviews
+
+### 👤 Authentication
+
+* User Registration
+* User Login
+* JWT Authentication
+
+### 🎯 Smart Filters
+
+* College Type (Government / Private / Deemed)
+* Minimum Rating
+* Sort by Fees
+* Sort by Rating
+* Sort by Name
+* Sort by Establishment Year
+
+### 📱 Responsive Design
+
+* Mobile Friendly
+* Tablet Friendly
+* Desktop Friendly
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+* Next.js 16
+* React
+* TypeScript
+* Tailwind CSS
+
+### Backend
+
+* Next.js API Routes
+* Prisma ORM
+
+### Database
+
+* PostgreSQL
+* Neon Database
+
+### Authentication
+
+* JWT
+* bcryptjs
+
+### Deployment
+
+* Vercel
+
+---
+
+## 📂 Project Structure
+
+```bash
+app/
+├── api/
+│   ├── auth/
+│   └── colleges/
+├── colleges/
+├── compare/
+├── login/
+
+lib/
+├── auth.ts
+├── prisma.ts
+
+prisma/
+├── schema.prisma
+├── seed.ts
+└── migrations/
+```
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/Skiran321/college-Finder.git
+```
+
+Move into the project:
+
+```bash
+cd college-Finder
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Configure environment variables:
+
+```env
+DATABASE_URL=your_database_url
+JWT_SECRET=your_secret_key
+```
+
+Generate Prisma Client:
+
+```bash
+npx prisma generate
+```
+
+Run migrations:
+
+```bash
+npx prisma migrate deploy
+```
+
+Seed the database:
+
+```bash
+npx prisma db seed
+```
+
+Start development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
